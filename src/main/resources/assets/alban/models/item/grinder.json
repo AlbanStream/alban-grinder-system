@@ -1,0 +1,7 @@
+{
+  "parent": "alban:item/grinder_vide",
+  "overrides": [
+    { "predicate": { "state": 1.0 }, "model": "alban:item/grinder_charge" },
+    { "predicate": { "state": 2.0 }, "model": "alban:item/grinder_plein" }
+  ]
+}
